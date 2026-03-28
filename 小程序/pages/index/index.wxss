@@ -1,0 +1,65 @@
+.back{
+    position: fixed;/**/
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover; 
+    z-index: -1; 
+    background: linear-gradient(to top, #e1e6cf, #47f4f7);  
+}
+
+.allBlock_diagram{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 200rpx;
+}
+
+.Block_diagram{
+    width: 200rpx;
+    height: 230rpx;
+    border-radius: 40px;
+    background: linear-gradient(to top right, #cfeef1, #e0ee43);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 25rpx;
+}
+
+.picture{
+    width: 80rpx;
+    height: 80rpx;
+    margin: 20rpx;
+}
+
+.T{
+    text-align: center;
+}
+
+.t{
+    font-size: 30rpx;
+    color:rgb(253, 255, 254);
+}
+
+.s_data{
+    font-size: 30rpx;
+    font-weight: bold;
+}
+
+.bottom{
+    display: flex;
+    margin-top:120rpx ;
+    justify-content: center;
+}
+.bottom_text{
+    color: #025c02;
+    font-weight:bold;
+    transform: skew(-35deg) scale(1.02); 
+    transform-origin: center; 
+    letter-spacing: 8rpx; 
+}
+
+
+
+
+

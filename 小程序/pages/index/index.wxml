@@ -1,0 +1,68 @@
+<view class="back" >
+
+</view>
+
+<view class="allBlock_diagram">
+
+
+     <view class="Block_diagram">
+        <image class="picture" src="/image/温度 (5).png"></image>
+        <view class="T">
+            <view class="t">环境温度</view>
+            <view class="s_data">{{temp}}℃</view>
+         </view>
+    </view>
+
+    <view class="Block_diagram">
+        <image class="picture" src="/image/温湿度.png"></image>
+        <view class="T">
+             <view class="t">环境湿度</view>
+             <view class="s_data">{{hum}}%</view>
+         </view>
+    </view>
+
+    <view class="Block_diagram">
+        <image class="picture" src="/image/二氧化碳.png"></image>
+        <view class="T">
+             <view class="t">二氧化碳</view>
+             <view class="s_data">{{mq135}}%</view>
+         </view>
+    </view>
+
+    <view class="Block_diagram" >
+        <image class="picture" src="/image/土壤湿度.png"></image>
+        <view class="T">
+            <view class="t">土壤湿度</view>
+             <view class="s_data">{{tr}}%</view>
+        </view>
+    </view>
+
+
+    <view class="Block_diagram" >
+        <image class="picture" src="/image/水泵.png"></image>
+        <view class="T">
+            <view class="t">洒水器</view>
+            <switch class="k" bindchange="Onenet_ctrl"  />
+        </view>
+    </view>
+
+    <view class="Block_diagram" >
+        <image class="picture" src="/image/灯桩.png"></image>
+        <view class="T">
+            <view class="t">补光灯</view>
+            <switch class="k" bindchange="Onenet_ctrl"  />
+        </view>
+    </view>
+
+</view>
+
+
+
+
+
+
+
+
+
+
+ 
